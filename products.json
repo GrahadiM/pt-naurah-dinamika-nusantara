@@ -83,6 +83,192 @@
       "notes": [
         "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
       ]
+    },
+    {
+      "id": "anti-riot-helm-pro",
+      "title": "Anti Riot Helm Pro",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/ANTI RIOT HELM PRO.jpeg",
+      "shortDesc": "Helm anti-huru-hara material ABS, visor PC 2.0–5.0 mm, pelindung leher kulit buatan tahan api.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Anti Riot Helm Pro" },
+        { "label": "Warna", "value": "Hitam" },
+        { "label": "Material", "value": "ABS" },
+        { "label": "Visor Material", "value": "PC" },
+        { "label": "Ketebalan Visor", "value": "2.0-5,0mm" },
+        { "label": "Tali Dagu", "value": "Karet" },
+        { "label": "Pelindung Leher", "value": "Kulit Buatan Tahan Api, Dapat Dilepas" },
+        { "label": "Pengiriman Pengarah Cahaya", "value": "Lebih Dari 85%" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "anti-cut-tactical-gloves",
+      "title": "Anti Cut Tactical Gloves",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
+      "image": "assets/img/products/ANTI CUT TACTICAL GLOVES.jpeg",
+      "shortDesc": "Sarung tangan taktis anti-sayat bahan rajut Nomex™ DuPont® & kulit sapi, benang aramid, antistatis.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Anti Cut Tactical Gloves" },
+        { "label": "Warna", "value": "Hitam" },
+        { "label": "Material", "value": "Kain rajut Nomex&trade; dari DuPont&reg; dan Kulit Sapi" },
+        { "label": "Berat", "value": "250&ndash;260 g/m&sup2; (&plusmn; 3%)" },
+        { "label": "Benang", "value": "Aramid" },
+        {
+          "label": "Kualitas Kulit &amp; Keunggulan",
+          "value": "Kualitas kulit: Tinggi<br>&bull; Tahan Terhadap Sobekan<br>&bull; Performa Antistatis<br>&bull; Kain Yang Terbuat Dari Serat Kuat, Tahan Terhadap Sobekan Dan Abrasi"
+        }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "gas-mask-wl",
+      "title": "Gas Mask WL",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/GAS MASK WL.jpeg",
+      "shortDesc": "Masker gas material aloi & karet alami, ulir sekrup NATO, berat 250gr, visor anti-kabut ganda.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Gas Mask WL" },
+        { "label": "Material", "value": "Aloi" },
+        { "label": "Warna", "value": "Hitam" },
+        { "label": "Ulir Sekrup", "value": "Akordant NATO" },
+        { "label": "Struktur", "value": "Lembar Serat kaca multi-lapis" },
+        { "label": "Berat", "value": "250gr" },
+        {
+          "label": "Fitur &amp; Struktur Detail",
+          "value": "&bull; Visor Anti-Kabut Ganda<br>&bull; Visi yang benar secara Lebar<br>&bull; Ventilator Voice Projection (Proyeksi Suara)<br>&bull; Komunikasi yang efisien<br>&bull; Kanada Tunggal/Ganda<br>&bull; Keselamatan yang ditingkatkan<br>&bull; Material Karet alami"
+        }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "anti-riot-shield-fox-13",
+      "title": "Anti Riot Shield Fox 13",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/ANTI RIOT SHIELD FOX 13.jpeg",
+      "shortDesc": "Perisai anti-huru-hara transparan material ABS, diameter 660mm, tebal 4.0mm, berat 2,78kg.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Anti Riot Shield Fox 13" },
+        { "label": "Material", "value": "ABS" },
+        { "label": "Warna", "value": "Transparan" },
+        { "label": "Dimensi", "value": "Diameter 660mm,ketebalan 4.0 mm" },
+        { "label": "Berat", "value": "2,78kg" },
+        { "label": "Area Perlindungan", "value": "0.43" },
+        { "label": "Penyebaran Produk", "value": "&ge;80%" },
+        { "label": "Resistansi Kebocoran", "value": "147J kebocoran energi kinetik memenuhi standar" },
+        { "label": "Kekuatan Benturan", "value": "147J dampak energi kinetik memenuhi standar" },
+        { "label": "Kekuatan Koneksi Pegangan", "value": "&gt;=500N" },
+        { "label": "Kekuatan Koneksi Tali Lengan", "value": "&gt;=500N" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "firefighter-fireman-gloves",
+      "title": "Firefighter Fireman Gloves",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/FIREFIGHTER FIREMAN GLOVES.jpeg",
+      "shortDesc": "Sarung tangan pemadam kebakaran berbahan kulit split, kulit sapi & kulit kambing, tahan panas & anti-statis.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Firefighter Fireman Gloves" },
+        { "label": "Material", "value": "Cow Split Leather, Cowhide, Goat Skin" },
+        { "label": "Function", "value": "Anti-scratch, Heat Insulation, Anti-Static, Hand Protection" },
+        { "label": "Color", "value": "Black,Red, Blue,Grey, Yellow" },
+        { "label": "Applications", "value": "High Temperature Environment In Firefighting, Semiconductor, Electronics, Precision Instruments, Integrated Circuits, Liquid Crystal Displays And Other Electronics And Biopharmaceuticals, Optical Instruments, Food And Other Industries" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "heat-resistant-boots",
+      "title": "Heat Resistant Boots",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/HEAT RESISTANT BOOTS.jpeg",
+      "shortDesc": "Sepatu bot tahan panas & anti-api material polyaramide, toe cap & sol antitembus besi, sekitar &plusmn;2.200g/pasang.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Heat Resistant Boots" },
+        { "label": "Material Utama", "value": "Polyaramide tahan panas dan anti api, serta tahan terhadap paparan zat kimia ringan hingga korosif." },
+        { "label": "Perlindungan Kaki", "value": "Pelindung jari kaki (toe cap) dari besi/baja tahan karat dan sol/lapisan antitembus dari besi untuk menahan benturan serta benda tajam (seperti paku atau pecahan logam)." },
+        { "label": "Sol", "value": "Sol anti-slip dengan daya cengkeram tinggi untuk permukaan licin atau berbahaya." },
+        { "label": "Warna", "value": "Hitam Kuning" },
+        { "label": "Berat", "value": "Sekitar &plusmn;2.200 gram per pasang (tergantung ukuran)" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "fire-helmet",
+      "title": "Fire Helmet",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/FIRE HELMET.jpeg",
+      "shortDesc": "Helm pemadam material polyetherimide, tahan suhu hingga 260&deg;C, gaya benturan maks 4000 N, pelindung leher aramid.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Fire Helmet" },
+        { "label": "Material Shell", "value": "Polyetherimide" },
+        { "label": "Ketahanan Suhu Maksimum", "value": "Hingga 260&deg;C (baik pada shell maupun lensa)" },
+        { "label": "Gaya Benturan Maksimum", "value": "4000 N" },
+        { "label": "Material Lensa / Visor", "value": "PPSU / Polycarbonate (PC)" },
+        { "label": "Pelindung Leher (Neck Protector)", "value": "Kain Aramid tahan api (flame-retardant) untuk menutup celah ke baju pemadam." },
+        { "label": "Sistem Pengikat", "value": "Chinstrap / Retention System" },
+        { "label": "Berat Paket", "value": "Sekitar 5.000 gram (5 kg)" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "stelan-tahan-panas",
+      "title": "Stelan Tahan Panas",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/STELAN TAHAN PANAS.jpeg",
+      "shortDesc": "Stelan tahan panas material aluminium foil, penghambat api & refleksi termal tinggi, hidrostatik > 4,000 Pa.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Stelan Tahan Panas" },
+        { "label": "Material", "value": "Aluminium foil" },
+        {
+          "label": "Penghambat api",
+          "value": "Waktu pembakaran berkelanjutan &lt;2<br>Waktu tahan api &lt;5"
+        },
+        {
+          "label": "Kekuatan robek (N)",
+          "value": "Bujur &gt;32<br>Garis Lintang &gt;32"
+        },
+        {
+          "label": "Breaking strength (N)",
+          "value": "Longitude &gt;450<br>Latitude &gt;450"
+        },
+        {
+          "label": "Foil panjang gelombang pemantul panas pengintai 400-1000",
+          "value": "Refleksi total &gt;70%<br>Pancaran refleksi &gt;40%"
+        },
+        {
+          "label": "Tahan radiasi permeabilitas panas (&deg;C), menjaga 10kw/m2 pada jarak 1,75m2 untuk 30 detik",
+          "value": "Suhu permukaan bagian dalam meningkat &lt;25 &#8451;"
+        },
+        { "label": "Kekuatan mengupas (N/30mm)", "value": "&gt; 9" },
+        { "label": "Kinerja impermeabilitas (Pa)", "value": "Tekanan hidrostatik &gt; 4,000" },
+        { "label": "Kekuatan pemecah jahitan", "value": "&gt; 400" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
     }
   ]
 }
