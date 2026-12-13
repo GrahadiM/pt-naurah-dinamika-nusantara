@@ -6,10 +6,8 @@
     <meta charset="UTF-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>PT NAURAH DINAMIKA NUSANTARA</title>
-    <meta name="keywords"
-        content="PT NAURAH DINAMIKA NUSANTARA, IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, Perlengkapan Khusus TNI/POLRI">
-    <meta name="description"
-        content="PT NAURAH DINAMIKA NUSANTARA bergerak di bidang IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, serta perlengkapan khusus TNI/POLRI dan memberikan Solusi dan Layanan terbaik kepada customer.">
+    <meta name="keywords" content="PT NAURAH DINAMIKA NUSANTARA, IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, Perlengkapan Khusus TNI/POLRI, Perlengkapan Taktis, Perlengkapan Keselamatan">
+    <meta name="description" content="PT NAURAH DINAMIKA NUSANTARA bergerak di bidang IT Solution, Software Development, AI, Security Barrier, Keamanan Gedung, Peralatan Penjinak Bom, Kendaraan Khusus, serta perlengkapan khusus TNI/POLRI dan memberikan Solusi dan Layanan terbaik kepada customer.">
     <meta name="author" content="Abdurrahman Grahadi Maulana">
 
     <!-- Favicons -->
@@ -31,13 +29,210 @@
     <!-- Main CSS File -->
     <link href="assets/css/main.css" rel="stylesheet">
 
-    <!-- =======================================================
-    * Template Name: eNno
-    * Template URL: https://bootstrapmade.com/enno-free-simple-bootstrap-template/
-    * Updated: Aug 07 2024 with Bootstrap v5.3.3
-    * Author: BootstrapMade.com
-    * License: https://bootstrapmade.com/license/
-    ======================================================== -->
+    <style>
+        /*--------------------------------------------------------------
+        # Products Section (Selaras dengan Tema Halaman)
+        --------------------------------------------------------------*/
+        .products .products-filters {
+            padding: 0;
+            margin: 0 auto 36px auto;
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .products .products-filters li {
+            cursor: pointer;
+            padding: 8px 22px;
+            font-family: var(--heading-font);
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.4;
+            color: var(--heading-color);
+            background-color: var(--surface-color);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+            border-radius: 50px;
+            transition: 0.3s;
+            user-select: none;
+        }
+
+        .products .products-filters li:hover,
+        .products .products-filters li.filter-active {
+            color: var(--contrast-color);
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        .products .product-item.is-hidden {
+            display: none;
+        }
+
+        .products .product-card {
+            background-color: var(--surface-color);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+            border-radius: 10px;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .products .product-card:hover {
+            box-shadow: 0px 0 20px rgba(0, 0, 0, 0.08);
+            border-color: color-mix(in srgb, var(--accent-color), transparent 55%);
+        }
+
+        .products .product-img {
+            aspect-ratio: 10 / 10;
+            overflow: hidden;
+            background-color: color-mix(in srgb, var(--accent-color), transparent 94%);
+        }
+
+        .products .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .products .product-body {
+            padding: 22px 24px 24px 24px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .products .product-category {
+            font-family: var(--heading-font);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--accent-color);
+            margin-bottom: 6px;
+        }
+
+        .products .product-body h3 {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--heading-color);
+        }
+
+        .products .product-body p {
+            font-size: 14px;
+            color: color-mix(in srgb, var(--default-color), transparent 35%);
+            margin-bottom: 18px;
+        }
+
+        .products .product-learn-more {
+            margin-top: auto;
+            align-self: flex-start;
+            background: none;
+            border: 0;
+            padding: 0;
+            font-family: var(--heading-font);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent-color);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .products .product-learn-more:hover {
+            gap: 10px;
+        }
+
+        /* Modal Detail Produk */
+        .product-modal .modal-content {
+            background-color: var(--surface-color);
+            color: var(--default-color);
+            border-radius: 15px;
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+            box-shadow: 0px 0 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .product-modal .product-modal-badge {
+            display: inline-block;
+            font-family: var(--heading-font);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-color);
+            background-color: color-mix(in srgb, var(--accent-color), transparent 88%);
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 6px;
+        }
+
+        .product-modal .product-spec-table {
+            background-color: color-mix(in srgb, var(--accent-color), transparent 95%);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .product-modal .product-spec-table table {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        .product-modal .product-spec-table th {
+            width: 38%;
+            font-family: var(--heading-font);
+            font-weight: 700;
+            color: var(--heading-color);
+            background-color: transparent;
+            border-color: color-mix(in srgb, var(--default-color), transparent 90%);
+            padding: 10px 14px;
+            vertical-align: top;
+        }
+
+        .product-modal .product-spec-table td {
+            color: var(--default-color);
+            background-color: transparent;
+            border-color: color-mix(in srgb, var(--default-color), transparent 90%);
+            padding: 10px 14px;
+            vertical-align: top;
+        }
+
+        .product-modal .product-spec-table tr:last-child th,
+        .product-modal .product-spec-table tr:last-child td {
+            border-bottom: 0;
+        }
+
+        .product-modal .product-notes {
+            margin-bottom: 0;
+            padding-left: 1.25rem;
+            font-size: 14px;
+        }
+
+        .product-modal .product-notes li + li {
+            margin-top: 4px;
+        }
+
+        .product-modal .btn-theme-primary {
+            background-color: var(--accent-color);
+            color: var(--contrast-color);
+            border: 0;
+            border-radius: 50px;
+            padding: 9px 22px;
+            font-family: var(--heading-font);
+            font-weight: 500;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .product-modal .btn-theme-primary:hover {
+            background-color: color-mix(in srgb, var(--accent-color), transparent 15%);
+            color: var(--contrast-color);
+        }
+    </style>
 
 </head>
 
@@ -47,8 +242,7 @@
         <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
             <a href="index.html" class="logo d-flex align-items-center me-auto">
-                <!-- Uncomment the line below if you also wish to use an image logo -->
-                <!-- <img src="assets/img/logo.png" alt=""> -->
+                <img src="assets/img/logo.png" alt="Logo PT Naurah Dinamika Nusantara">
                 <h1 class="sitename">NAURAH DN</h1>
             </a>
 
@@ -57,7 +251,7 @@
                     <li><a href="#hero" class="active">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#products">Products</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
@@ -86,7 +280,7 @@
                         </div>
                     </div>
                     <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="100">
-                        <img src="assets/img/hero-img.png" class="img-fluid animated" alt="">
+                        <img src="assets/img/hero-img.png" class="img-fluid animated" alt="PT Naurah Dinamika Nusantara">
                     </div>
                 </div>
             </div>
@@ -101,7 +295,7 @@
                     <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
                         <div class="service-item position-relative">
                             <div class="icon"><i class="bi bi-activity icon"></i></div>
-                            <h4><a href="javascript:void(0);" class="stretched-link">Services Teknologi Masa Depan</a></h4>
+                            <h4><a href="#services" class="stretched-link">Services Teknologi Masa Depan</a></h4>
                             <p>Memberikan layanan dengan fokus pada pengembangan perangkat berstandar tinggi.</p>
                         </div>
                     </div>
@@ -110,7 +304,7 @@
                     <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
                         <div class="service-item position-relative">
                             <div class="icon"><i class="bi bi-bounding-box-circles icon"></i></div>
-                            <h4><a href="javascript:void(0);" class="stretched-link">Peralatan Pertahanan Khusus</a></h4>
+                            <h4><a href="#services" class="stretched-link">Peralatan Pertahanan Khusus</a></h4>
                             <p>Menyediakan perlengkapan navigasi dan pertahanan untuk kebutuhan TNI dan POLRI.</p>
                         </div>
                     </div>
@@ -119,7 +313,7 @@
                     <div class="col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
                         <div class="service-item position-relative">
                             <div class="icon"><i class="bi bi-calendar4-week icon"></i></div>
-                            <h4><a href="javascript:void(0);" class="stretched-link">Keamanan Tanpa Kompromi</a></h4>
+                            <h4><a href="#services" class="stretched-link">Keamanan Tanpa Kompromi</a></h4>
                             <p>Solusi keamanan gedung dan fasilitas yang dirancang untuk melindungi dengan optimal.</p>
                         </div>
                     </div>
@@ -143,8 +337,8 @@
 
                 <div class="row gy-4">
                     <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="100">
-                        <img src="assets/img/about.png" class="img-fluid" alt="">
-                        <a href="https://www.youtube.com/watch?v=yrlOL63NEKY" class="glightbox pulsating-play-btn"></a>
+                        <img src="assets/img/about.png" class="img-fluid" alt="Tentang PT Naurah Dinamika Nusantara">
+                        <a href="https://www.youtube.com/watch?v=yrlOL63NEKY" class="glightbox pulsating-play-btn" aria-label="Putar Video Profil"></a>
                     </div>
                     <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="200">
                         <h3>PT NAURAH DINAMIKA NUSANTARA</h3>
@@ -183,62 +377,12 @@
         </section>
         <!-- /About Section -->
 
-        <!-- Stats Section -->
-        <section id="stats" class="stats section">
-
-            <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-                <div class="row gy-4">
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item text-center w-100 h-100">
-                            <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>Clients</p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item text-center w-100 h-100">
-                            <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>Projects</p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item text-center w-100 h-100">
-                            <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>Hours Of Support</p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                    <div class="col-lg-3 col-md-6">
-                        <div class="stats-item text-center w-100 h-100">
-                            <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1"
-                                class="purecounter"></span>
-                            <p>Workers</p>
-                        </div>
-                    </div>
-                    <!-- End Stats Item -->
-
-                </div>
-
-            </div>
-
-        </section>
-        <!-- /Stats Section -->
-
         <!-- Services Section -->
         <section id="services" class="services section light-background">
 
             <!-- Section Title -->
             <div class="container section-title" data-aos="fade-up">
-                <span>Services</span>
+                <span>Our Services</span>
                 <h2>Services</h2>
             </div>
             <!-- End Section Title -->
@@ -252,7 +396,7 @@
                             <div class="icon">
                                 <i class="bi bi-activity"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Services Teknologi Masa Depan</h3>
                             </a>
                             <p>
@@ -267,7 +411,7 @@
                             <div class="icon">
                                 <i class="bi bi-broadcast"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Inovasi Tanpa Batas</h3>
                             </a>
                             <p>
@@ -282,7 +426,7 @@
                             <div class="icon">
                                 <i class="bi bi-easel"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Sistem Navigasi Terintegrasi</h3>
                             </a>
                             <p>
@@ -297,13 +441,12 @@
                             <div class="icon">
                                 <i class="bi bi-bounding-box-circles"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Peralatan Pertahanan Khusus</h3>
                             </a>
                             <p>
                                 Menyediakan perlengkapan navigasi dan pertahanan untuk kebutuhan TNI dan POLRI.
                             </p>
-                            <a href="javascript:void(0);" class="stretched-link"></a>
                         </div>
                     </div>
                     <!-- End Service Item -->
@@ -313,13 +456,12 @@
                             <div class="icon">
                                 <i class="bi bi-calendar4-week"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Keamanan Tanpa Kompromi</h3>
                             </a>
                             <p>
                                 Solusi keamanan gedung dan fasilitas yang dirancang untuk melindungi dengan optimal.
                             </p>
-                            <a href="javascript:void(0);" class="stretched-link"></a>
                         </div>
                     </div>
                     <!-- End Service Item -->
@@ -329,13 +471,12 @@
                             <div class="icon">
                                 <i class="bi bi-chat-square-text"></i>
                             </div>
-                            <a href="javascript:void(0);" class="stretched-link">
+                            <a href="#contact" class="stretched-link">
                                 <h3>Komitmen Pelayanan Cepat</h3>
                             </a>
                             <p>
                                 Dukungan pelanggan 24/7 dengan instalasi dan konfigurasi detail.
                             </p>
-                            <a href="javascript:void(0);" class="stretched-link"></a>
                         </div>
                     </div>
                     <!-- End Service Item -->
@@ -347,207 +488,70 @@
         </section>
         <!-- /Services Section -->
 
-        <!-- Portofolio Section -->
-        <section id="portfolio" class="portfolio section">
+        <!-- Products Section -->
+        <section id="products" class="products section">
 
             <!-- Section Title -->
             <div class="container section-title" data-aos="fade-up">
-                <span>Portofolio</span>
-                <h2>Portofolio</h2>
+                <span>Our Products</span>
+                <h2>Products</h2>
+                <p>Penyediaan Perlengkapan Taktis dan Perlengkapan Keselamatan berstandar tinggi untuk kebutuhan operasional, pertahanan, dan keamanan fasilitas.</p>
             </div>
             <!-- End Section Title -->
 
             <div class="container">
 
-                <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+                <!-- Products Filters -->
+                <ul class="products-filters" role="tablist" aria-label="Filter Kategori Produk" data-aos="fade-up" data-aos-delay="100">
+                    <li data-filter="*" class="filter-active" role="tab" tabindex="0" aria-selected="true">All</li>
+                    <li data-filter="filter-perlengkapan-taktis" role="tab" tabindex="0" aria-selected="false">Perlengkapan Taktis</li>
+                    <li data-filter="filter-perlengkapan-keselamatan" role="tab" tabindex="0" aria-selected="false">Perlengkapan Keselamatan</li>
+                </ul>
+                <!-- End Products Filters -->
 
-                    <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-                        <li data-filter="*" class="filter-active">All</li>
-                        <li data-filter=".filter-app">App</li>
-                        <li data-filter=".filter-product">Product</li>
-                        <li data-filter=".filter-branding">Branding</li>
-                        <li data-filter=".filter-books">Books</li>
-                    </ul><!-- End Portofolio Filters -->
-
-                    <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-                            <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>App 1</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/app-1.jpg" title="App 1"
-                                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-                            <img src="assets/img/portfolio/product-1.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Product 1</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/product-1.jpg" title="Product 1"
-                                    data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-                            <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Branding 1</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/branding-1.jpg" title="Branding 1"
-                                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-                            <img src="assets/img/portfolio/books-1.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Books 1</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/books-1.jpg" title="Branding 1"
-                                    data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-                            <img src="assets/img/portfolio/app-2.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>App 2</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/app-2.jpg" title="App 2"
-                                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-                            <img src="assets/img/portfolio/product-2.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Product 2</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/product-2.jpg" title="Product 2"
-                                    data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-                            <img src="assets/img/portfolio/branding-2.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Branding 2</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/branding-2.jpg" title="Branding 2"
-                                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-                            <img src="assets/img/portfolio/books-2.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Books 2</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/books-2.jpg" title="Branding 2"
-                                    data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-                            <img src="assets/img/portfolio/app-3.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>App 3</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/app-3.jpg" title="App 3"
-                                    data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-                            <img src="assets/img/portfolio/product-3.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Product 3</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/product-3.jpg" title="Product 3"
-                                    data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-                            <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Branding 3</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/branding-3.jpg" title="Branding 2"
-                                    data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-                            <img src="assets/img/portfolio/books-3.jpg" class="img-fluid" alt="">
-                            <div class="portfolio-info">
-                                <h4>Books 3</h4>
-                                <p>Lorem ipsum, dolor sit amet consectetur</p>
-                                <a href="assets/img/portfolio/books-3.jpg" title="Branding 3"
-                                    data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i
-                                        class="bi bi-zoom-in"></i></a>
-                                <a href="portfolio-details.html" title="More Details" class="details-link"><i
-                                        class="bi bi-link-45deg"></i></a>
-                            </div>
-                        </div>
-                        <!-- End Portofolio Item -->
-
-                    </div>
-                    <!-- End Portfolio Container -->
-
-                </div>
+                <!-- Products Grid Container (Diisi dari products.json) -->
+                <div id="productsGrid" class="row gy-4" data-aos="fade-up" data-aos-delay="200"></div>
+                <!-- End Products Grid Container -->
 
             </div>
 
         </section>
-        <!-- /Portfolio Section -->
+        <!-- /Products Section -->
+
+        <!-- Modal Detail Produk -->
+        <div class="modal fade product-modal" id="productDetailModal" tabindex="-1" aria-labelledby="productDetailLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header border-bottom-0 pb-0">
+                        <div>
+                            <span class="product-modal-badge" id="modalBadgeCategory">Kategori</span>
+                            <h5 class="modal-title fw-bold" id="productDetailLabel">Nama Produk</h5>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="overflow-hidden mb-3" style="border-radius: 10px;">
+                            <img src="" alt="" id="modalProductImage" class="img-fluid w-100" style="max-height: 1200px; object-fit: cover;">
+                        </div>
+                        <h6 class="fw-bold mb-2">Detail Spesifikasi Produk</h6>
+                        <div class="product-spec-table mb-3">
+                            <table class="table table-sm">
+                                <tbody id="modalProductSpecsTable"></tbody>
+                            </table>
+                        </div>
+                        <h6 class="fw-bold mb-2">Keterangan</h6>
+                        <ul id="modalProductNotes" class="product-notes"></ul>
+                    </div>
+                    <div class="modal-footer border-top-0 pt-0 justify-content-between">
+                        <a href="#" id="modalProductWhatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-theme-primary">
+                            <i class="bi bi-whatsapp me-1"></i> Pesan / Hubungi Admin
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary rounded-pill px-4" data-bs-dismiss="modal">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Modal Detail Produk -->
 
         <!-- Call To Action Section -->
         <section id="call-to-action" class="call-to-action section accent-background">
@@ -576,7 +580,7 @@
 
             <!-- Section Title -->
             <div class="container section-title" data-aos="fade-up">
-                <span>Section Title</span>
+                <span>Contact Us</span>
                 <h2>Contact</h2>
             </div>
             <!-- End Section Title -->
@@ -693,31 +697,28 @@
                 <div class="col-lg-2 col-md-3 footer-links">
                     <h4>Useful Links</h4>
                     <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#hero">Home</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#about">About Us</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#services">Our Services</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#products">Our Products</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-2 col-md-3 footer-links">
-                    <h4>Our Services</h4>
+                    <h4>Product Categories</h4>
                     <ul>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Web Design</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Web Development</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Product Management</a></li>
-                        <li><i class="bi bi-chevron-right"></i> <a href="#">Marketing</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#products">Perlengkapan Taktis</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="#products">Perlengkapan Keselamatan</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-4 col-md-12">
                     <h4>Follow Us</h4>
-                    <!-- <p>Cras fermentum odio eu feugiat lide par naso tierra videa magna derita valies</p> -->
                     <div class="social-links d-flex">
-                        <a href=""><i class="bi bi-twitter-x"></i></a>
-                        <a href=""><i class="bi bi-facebook"></i></a>
-                        <a href=""><i class="bi bi-instagram"></i></a>
-                        <a href=""><i class="bi bi-linkedin"></i></a>
+                        <a href="#contact" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#contact" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#contact" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#contact" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                     </div>
                 </div>
 
@@ -748,6 +749,219 @@
 
     <!-- Main JS File -->
     <script src="assets/js/main.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const FALLBACK_PRODUCTS = [
+                {
+                    id: 'combat-shirt-delta',
+                    title: 'Combat Shirt Delta',
+                    category: 'Perlengkapan Taktis',
+                    filterClass: 'filter-perlengkapan-taktis',
+                    image: 'assets/img/products/combat-shirt-delta.jpg',
+                    shortDesc: 'Bahan badan kain Scuba & lengan kain Twill (Polyester 93%, Spandex 7%), warna Hijau Army, ukuran S–XXXXL.',
+                    specs: [
+                        { label: 'Nama Produk', value: 'COMBAT SHIRT DELTA' },
+                        { label: 'Bahan Bagian Badan', value: 'KAIN SCUBA' },
+                        { label: 'Bahan Bagian Lengan', value: 'KAIN TWILL' },
+                        { label: 'Komposisi Bahan', value: 'POLYESTER 93% DAN SPANDEX 7%' },
+                        { label: 'Warna', value: 'HIJAU ARMY' },
+                        { label: 'Ukuran', value: 'S,M,L,XL,XXL,XXXL DAN XXXXL' }
+                    ],
+                    notes: [
+                        'PRODUK INI BISA DICUSTOM SESUAI DENGAN KEINGINAN USER.',
+                        'UNTUK PEMESANAN SILAHKAN MENGHUBUNGI ADMIN KAMI.'
+                    ]
+                },
+                {
+                    id: 'tactical-vest-carrier-v2',
+                    title: 'Tactical Plate Carrier V2',
+                    category: 'Perlengkapan Taktis',
+                    filterClass: 'filter-perlengkapan-taktis',
+                    image: 'assets/img/products/tactical-vest-carrier-v2.jpg',
+                    shortDesc: 'Rompi taktis modular MOLLE berbahan Cordura 1000D, warna Hitam & Olive, ukuran All Size Adjustable.',
+                    specs: [
+                        { label: 'Nama Produk', value: 'TACTICAL PLATE CARRIER V2' },
+                        { label: 'Bahan Utama', value: 'CORDURA 1000D' },
+                        { label: 'Sistem Modular', value: 'WEBBING MOLLE & QUICK RELEASE BUCKLE' },
+                        { label: 'Warna', value: 'HITAM / OLIVE DRAB' },
+                        { label: 'Ukuran', value: 'ALL SIZE ADJUSTABLE (S - XXL)' }
+                    ],
+                    notes: [
+                        'PRODUK INI BISA DICUSTOM SESUAI DENGAN KEINGINAN USER.',
+                        'UNTUK PEMESANAN SILAHKAN MENGHUBUNGI ADMIN KAMI.'
+                    ]
+                },
+                {
+                    id: 'security-barrier-gate-pro',
+                    title: 'Security Barrier Gate Pro',
+                    category: 'Perlengkapan Keselamatan',
+                    filterClass: 'filter-perlengkapan-keselamatan',
+                    image: 'assets/img/products/security-barrier-gate-pro.jpg',
+                    shortDesc: 'Barrier pengamanan perimeter & akses kendaraan, material Baja Karbon Powder Coating, warna Kuning / Hitam.',
+                    specs: [
+                        { label: 'Nama Produk', value: 'SECURITY BARRIER GATE PRO' },
+                        { label: 'Material Rangka', value: 'BAJA KARBON POWDER COATING' },
+                        { label: 'Reflektor', value: 'HIGH INTENSITY REFLECTIVE TAPE' },
+                        { label: 'Warna', value: 'KUNING & HITAM' },
+                        { label: 'Aplikasi', value: 'KEAMANAN GEDUNG, FASILITAS & AREA VITAL' }
+                    ],
+                    notes: [
+                        'PRODUK INI BISA DICUSTOM SESUAI DENGAN KEINGINAN USER.',
+                        'UNTUK PEMESANAN SILAHKAN MENGHUBUNGI ADMIN KAMI.'
+                    ]
+                },
+                {
+                    id: 'safety-harness-full-body',
+                    title: 'Full Body Safety Harness Pro',
+                    category: 'Perlengkapan Keselamatan',
+                    filterClass: 'filter-perlengkapan-keselamatan',
+                    image: 'assets/img/products/safety-harness-full-body.jpg',
+                    shortDesc: 'Sabuk pengaman kerja ketinggian dengan D-Ring belakang & depan, webbing polyester, warna Orange / Hitam.',
+                    specs: [
+                        { label: 'Nama Produk', value: 'FULL BODY SAFETY HARNESS PRO' },
+                        { label: 'Bahan Webbing', value: 'HIGH TENACITY POLYESTER' },
+                        { label: 'Titik Kait', value: 'DORSAL D-RING & CHEST ATTACHMENT' },
+                        { label: 'Warna', value: 'ORANGE & HITAM' },
+                        { label: 'Ukuran', value: 'UNIVERSAL ADJUSTABLE' }
+                    ],
+                    notes: [
+                        'PRODUK INI BISA DICUSTOM SESUAI DENGAN KEINGINAN USER.',
+                        'UNTUK PEMESANAN SILAHKAN MENGHUBUNGI ADMIN KAMI.'
+                    ]
+                }
+            ];
+
+            const gridEl = document.getElementById('productsGrid');
+            const filterButtons = document.querySelectorAll('.products-filters li');
+            const detailModalEl = document.getElementById('productDetailModal');
+            const detailModal = detailModalEl ? new bootstrap.Modal(detailModalEl) : null;
+
+            let productsData = [];
+
+            function escapeHtml(str) {
+                return String(str ?? '')
+                    .replace(/&/g, '&')
+                    .replace(/</g, '<')
+                    .replace(/>/g, '>')
+                    .replace(/"/g, '"');
+            }
+
+            function renderProducts(items) {
+                productsData = items;
+                if (!gridEl) return;
+
+                gridEl.innerHTML = items.map(item => `
+                    <div class="col-lg-4 col-md-6 product-item ${escapeHtml(item.filterClass || '')}">
+                        <article class="product-card">
+                            <div class="product-img">
+                                <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy">
+                            </div>
+                            <div class="product-body">
+                                <span class="product-category">${escapeHtml(item.category)}</span>
+                                <h3>${escapeHtml(item.title)}</h3>
+                                <p>${escapeHtml(item.shortDesc)}</p>
+                                <button type="button" class="product-learn-more btn-open-product" data-product-id="${escapeHtml(item.id)}">
+                                    Learn More <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                `).join('');
+
+                bindModalTriggers();
+                if (typeof AOS !== 'undefined') {
+                    AOS.refresh();
+                }
+            }
+
+            function applyFilter(activeBtn) {
+                filterButtons.forEach(item => {
+                    item.classList.remove('filter-active');
+                    item.setAttribute('aria-selected', 'false');
+                });
+                activeBtn.classList.add('filter-active');
+                activeBtn.setAttribute('aria-selected', 'true');
+
+                const filterValue = activeBtn.getAttribute('data-filter');
+                const productItems = gridEl ? gridEl.querySelectorAll('.product-item') : [];
+
+                productItems.forEach(card => {
+                    if (filterValue === '*' || card.classList.contains(filterValue)) {
+                        card.classList.remove('is-hidden');
+                    } else {
+                        card.classList.add('is-hidden');
+                    }
+                });
+
+                if (typeof AOS !== 'undefined') {
+                    AOS.refresh();
+                }
+            }
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    applyFilter(this);
+                });
+                btn.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        applyFilter(this);
+                    }
+                });
+            });
+
+            function bindModalTriggers() {
+                document.querySelectorAll('.btn-open-product').forEach(trigger => {
+                    trigger.addEventListener('click', function () {
+                        const id = this.getAttribute('data-product-id');
+                        const data = productsData.find(p => p.id === id);
+                        if (!data || !detailModal) return;
+
+                        document.getElementById('modalBadgeCategory').textContent = data.category;
+                        document.getElementById('productDetailLabel').textContent = data.title;
+
+                        const imgEl = document.getElementById('modalProductImage');
+                        imgEl.src = data.image;
+                        imgEl.alt = data.title;
+
+                        const specsBody = document.getElementById('modalProductSpecsTable');
+                        specsBody.innerHTML = (data.specs || [])
+                            .map(spec => `<tr><th scope="row">${escapeHtml(spec.label)}</th><td>: ${escapeHtml(spec.value)}</td></tr>`)
+                            .join('');
+
+                        const notesList = document.getElementById('modalProductNotes');
+                        notesList.innerHTML = (data.notes || [])
+                            .map(note => `<li>${escapeHtml(note)}</li>`)
+                            .join('');
+
+                        const waMessage = encodeURIComponent(
+                            `Halo Admin PT Naurah Dinamika Nusantara, saya tertarik dan ingin memesan produk "${data.title}" (${data.category}).`
+                        );
+                        document.getElementById('modalProductWhatsapp').href =
+                            `https://wa.me/?phone=%2B6285767113554&text=${waMessage}`;
+
+                        detailModal.show();
+                    });
+                });
+            }
+
+            fetch('products.json', { cache: 'no-store' })
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Gagal memuat products.json');
+                    }
+                    return response.json();
+                })
+                .then(json => {
+                    const list = Array.isArray(json) ? json : json.products;
+                    renderProducts(Array.isArray(list) && list.length ? list : FALLBACK_PRODUCTS);
+                })
+                .catch(() => {
+                    renderProducts(FALLBACK_PRODUCTS);
+                });
+        });
+    </script>
 
 </body>
 

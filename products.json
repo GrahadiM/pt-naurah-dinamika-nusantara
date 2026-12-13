@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": "combat-shirt-texar-hijau",
+      "title": "Combat Shirt Texar Hijau",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
+      "image": "assets/img/products/COMBAT SHIRT TEXAR HIJAU.jpeg",
+      "shortDesc": "Kemeja tempur taktis dengan lengan NYCO & badan Polartec, warna Hijau, ukuran S–XXXXL.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Combat Shirt Texar Hijau" },
+        {
+          "label": "Spesifikasi Teknis",
+          "value": "• Kemeja tempur taktis bagian lengan terbuat dari bahan NYCO (50% nilon, 50% katun).<br>• Bagian badan terbuat dari bahan Polartec (100% poliester).<br>• Pas di badan dan memberikan keleluasaan bergerak.<br>• Sistem ventilasi yang efisien dan kemampuan menyerap keringat.<br>• Penguatan pada bagian siku menggunakan bahan Cordura 500D, dengan opsi untuk memasang bantalan pelindung.<br>• Saku di bagian bahu yang dilengkapi dengan ritsleting YKK.<br>• Panel velcro pada bagian bahu untuk menempelkan emblem atau patch.<br>• Ritsleting pendek di bagian kerah untuk perlindungan leher yang lebih baik dari angin dan gesekan.<br>• Manset dengan velcro yang dapat disesuaikan agar lebih pas saat dikenakan."
+        },
+        { "label": "Warna", "value": "HIJAU" },
+        { "label": "Ukuran", "value": "S,M,L,XL,XXL,XXXL DAN XXXXL" }
+      ],
+      "notes": [
+        "PRODUK INI BISA DICUSTOM SABLON/BORDIR LOGO/TULISAN SESUAI DENGAN KEINGINAN PESANAN.",
+        "UNTUK PEMESANAN SILAHKAN MENGHUBUNGI KONTAK YANG ADA DI WEBSITE KAMI."
+      ]
+    },
+    {
+      "id": "combat-shirt-texar-hitam",
+      "title": "Combat Shirt Texar Hitam",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
+      "image": "assets/img/products/COMBAT SHIRT TEXAR HITAM.jpeg",
+      "shortDesc": "Kemeja tempur taktis dengan lengan NYCO & badan Polartec, warna Hitam, ukuran S–XXXXL.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Combat Shirt Texar Hitam" },
+        {
+          "label": "Spesifikasi Teknis",
+          "value": "• Kemeja tempur taktis bagian lengan terbuat dari bahan NYCO (50% nilon, 50% katun).<br>• Bagian badan terbuat dari bahan Polartec (100% poliester).<br>• Pas di badan dan memberikan keleluasaan bergerak.<br>• Sistem ventilasi yang efisien dan kemampuan menyerap keringat.<br>• Penguatan pada bagian siku menggunakan bahan Cordura 500D, dengan opsi untuk memasang bantalan pelindung.<br>• Saku di bagian bahu yang dilengkapi dengan ritsleting YKK.<br>• Panel velcro pada bagian bahu untuk menempelkan emblem atau patch.<br>• Ritsleting pendek di bagian kerah untuk perlindungan leher yang lebih baik dari angin dan gesekan.<br>• Manset dengan velcro yang dapat disesuaikan agar lebih pas saat dikenakan."
+        },
+        { "label": "Warna", "value": "HITAM" },
+        { "label": "Ukuran", "value": "S,M,L,XL,XXL,XXXL DAN XXXXL" }
+      ],
+      "notes": [
+        "PRODUK INI BISA DICUSTOM SABLON/BORDIR LOGO/TULISAN SESUAI DENGAN KEINGINAN PESANAN.",
+        "UNTUK PEMESANAN SILAHKAN MENGHUBUNGI KONTAK YANG ADA DI WEBSITE KAMI."
+      ]
+    },
+    {
+      "id": "anti-riot-suit-pro",
+      "title": "Anti Riot Suit Pro",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/ANTI RIOT SUIT PRO.jpeg",
+      "shortDesc": "Pakaian anti-huru-hara material ABS, warna Hitam, berat 7.60 kg / set, ukuran tinggi 165cm–190cm universal.",
+      "specs": [
+        { "label": "Nama Produk", "value": "Anti Riot Suit Pro" },
+        { "label": "Warna", "value": "Hitam" },
+        { "label": "Material", "value": "ABS" },
+        { "label": "Berat", "value": "7.60 kg / set" },
+        { "label": "Tinggi", "value": "165cm to 190cm Universal" },
+        {
+          "label": "Area Proteksi",
+          "value": "1. Chest, Abdomen and Groin: &ge;0.1<br>2. Back: &ge;0.1<br>3. Arms :&ge;0.18<br>4. Legs :&ge;0.30"
+        },
+        {
+          "label": "Pengujian Suhu",
+          "value": "Performa tidak akan terpengaruh dalam rentang suhu -20&ordm;C hingga +55&ordm;C."
+        },
+        {
+          "label": "Ketahanan",
+          "value": "Perekat (velcro): &gt;7,2 N/cm&sup2;<br>Gesper: &gt;500 N<br>Sambungan: &gt;2000 N"
+        },
+        {
+          "label": "Pengujian Anti-tusuk",
+          "value": "Bagian dada, punggung, dan selangkangan pada pakaian anti-huru-hara ini tidak dapat ditembus saat ditusuk dengan tekanan statis sebesar 2000 N selama 1 menit (&ge; 20 J)."
+        },
+        {
+          "label": "Ketahanan terhadap Benturan pada Bagian Utama",
+          "value": "Pakaian anti-huru-hara ini tidak akan mengalami kerusakan atau cacat saat bagian dada dan lengannya dihantam berulang kali menggunakan bola baja seberat 7,5 kg yang dijatuhkan dari ketinggian 163 cm (&ge; 20 J)."
+        },
+        {
+          "label": "Pengujian Anti-benturan",
+          "value": "Bagian punggung dan dada hanya akan mengalami kerusakan dengan kedalaman &le; 2 cm saat menerima energi benturan sebesar 100 J."
+        }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    }
+  ]
+}
