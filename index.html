@@ -257,9 +257,7 @@
                 <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
             </nav>
 
-            <a class="btn-getstarted"
-                href="https://wa.me/?phone=%2B6285767113554&text=Saya+tertarik+dan+ingin+mendapatkan+informasi+lebih+lanjut+tentang+penawaran+Anda."
-                target="_blank">WhatsApp</a>
+            <a class="btn-getstarted" href="https://wa.me/?phone=%2B6285767113554&text=Saya+tertarik+dan+ingin+mendapatkan+informasi+lebih+lanjut+tentang+penawaran+Anda." target="_blank">WhatsApp</a>
 
         </div>
     </header>
@@ -280,7 +278,7 @@
                         </div>
                     </div>
                     <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="100">
-                        <img src="assets/img/hero-img.png" class="img-fluid animated" alt="PT Naurah Dinamika Nusantara">
+                        <img src="assets/img/hero-img.jpeg" class="img-fluid animated" alt="PT Naurah Dinamika Nusantara">
                     </div>
                 </div>
             </div>
@@ -337,8 +335,7 @@
 
                 <div class="row gy-4">
                     <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="100">
-                        <img src="assets/img/about.png" class="img-fluid" alt="Tentang PT Naurah Dinamika Nusantara">
-                        <a href="https://www.youtube.com/watch?v=yrlOL63NEKY" class="glightbox pulsating-play-btn" aria-label="Putar Video Profil"></a>
+                        <img src="assets/img/about.jpeg" class="img-fluid" alt="Tentang PT Naurah Dinamika Nusantara">
                     </div>
                     <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="200">
                         <h3>PT NAURAH DINAMIKA NUSANTARA</h3>
@@ -347,18 +344,12 @@
                             dan supplier berbagai peralatan seperti:
                         </p>
                         <ul>
-                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Teknik dan Industri: alat berat, mesin
-                                    industri, dan perlengkapan mekanik.</span></li>
-                            <li><i class="bi bi-check2-all"></i> <span>Material Konstruksi: baja, beton, kayu, pipa, dan
-                                    bahan bangunan lainnya.</span></li>
-                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Elektrikal: kabel, panel listrik,
-                                    generator, dan komponen listrik lainnya.</span></li>
-                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Keamanan: CCTV, alat pemadam kebakaran,
-                                    dan perlengkapan safety.</span></li>
-                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Kantor: furnitur, alat tulis, dan
-                                    perlengkapan IT.</span></li>
-                            <li><i class="bi bi-check2-all"></i> <span>Peralatan dan Bahan Pendukung Proyek: alat ukur,
-                                    perlengkapan las, dan bahan kimia konstruksi.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Teknik dan Industri: alat berat, mesin industri, dan perlengkapan mekanik.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Material Konstruksi: baja, beton, kayu, pipa, dan bahan bangunan lainnya.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Elektrikal: kabel, panel listrik, generator, dan komponen listrik lainnya.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Keamanan: CCTV, alat pemadam kebakaran, dan perlengkapan safety.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Peralatan Kantor: furnitur, alat tulis, dan perlengkapan IT.</span></li>
+                            <li><i class="bi bi-check2-all"></i> <span>Peralatan dan Bahan Pendukung Proyek: alat ukur, perlengkapan las, dan bahan kimia konstruksi.</span></li>
                             <li><i class="bi bi-check2-all"></i> <span>Peralatan TNI Polri</span></li>
                         </ul>
                         <p>
@@ -631,8 +622,7 @@
                     </div>
 
                     <div class="col-lg-7">
-                        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up"
-                            data-aos-delay="200">
+                        <form id="waContactForm" action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
                             <div class="row gy-4">
 
                                 <div class="col-md-6">
@@ -647,14 +637,12 @@
 
                                 <div class="col-md-12">
                                     <label for="subject-field" class="pb-2">Subject</label>
-                                    <input type="text" class="form-control" name="subject" id="subject-field"
-                                        required="">
+                                    <input type="text" class="form-control" name="subject" id="subject-field" required="">
                                 </div>
 
                                 <div class="col-md-12">
                                     <label for="message-field" class="pb-2">Message</label>
-                                    <textarea class="form-control" name="message" rows="10" id="message-field"
-                                        required=""></textarea>
+                                    <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
                                 </div>
 
                                 <div class="col-md-12 text-center">
@@ -960,6 +948,58 @@
                 .catch(() => {
                     renderProducts(FALLBACK_PRODUCTS);
                 });
+
+            // 3. Kirim Form Contact ke WhatsApp
+            const contactForm = document.getElementById('waContactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+
+                    const name = document.getElementById('name-field').value.trim();
+                    const email = document.getElementById('email-field').value.trim();
+                    const subject = document.getElementById('subject-field').value.trim();
+                    const message = document.getElementById('message-field').value.trim();
+
+                    const errorEl = contactForm.querySelector('.error-message');
+                    const sentEl = contactForm.querySelector('.sent-message');
+                    const loadingEl = contactForm.querySelector('.loading');
+
+                    if (!name || !email || !subject || !message) {
+                        if (errorEl) {
+                            errorEl.textContent = 'Mohon lengkapi semua kolom sebelum mengirim pesan.';
+                            errorEl.style.display = 'block';
+                        }
+                        return;
+                    }
+
+                    if (errorEl) {
+                        errorEl.textContent = '';
+                        errorEl.style.display = 'none';
+                    }
+                    if (loadingEl) {
+                        loadingEl.style.display = 'none';
+                    }
+
+                    const waText = [
+                        'Halo Admin PT Naurah Dinamika Nusantara,',
+                        '',
+                        `Nama: ${name}`,
+                        `Email: ${email}`,
+                        `Subject: ${subject}`,
+                        `Pesan: ${message}`
+                    ].join('\n');
+
+                    const waUrl = `https://wa.me/?phone=%2B6285767113554&text=${encodeURIComponent(waText)}`;
+
+                    if (sentEl) {
+                        sentEl.textContent = 'Mengarahkan ke WhatsApp...';
+                        sentEl.style.display = 'block';
+                    }
+
+                    window.open(waUrl, '_blank', 'noopener,noreferrer');
+                }, true);
+            }
         });
     </script>
 
