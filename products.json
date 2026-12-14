@@ -45,8 +45,8 @@
     {
       "id": "anti-riot-suit-pro",
       "title": "Anti Riot Suit Pro",
-      "category": "Perlengkapan Keselamatan",
-      "filterClass": "filter-perlengkapan-keselamatan",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
       "image": "assets/img/products/ANTI RIOT SUIT PRO.jpeg",
       "shortDesc": "Pakaian anti-huru-hara material ABS, warna Hitam, berat 7.60 kg / set, ukuran tinggi 165cm–190cm universal.",
       "specs": [
@@ -87,8 +87,8 @@
     {
       "id": "anti-riot-helm-pro",
       "title": "Anti Riot Helm Pro",
-      "category": "Perlengkapan Keselamatan",
-      "filterClass": "filter-perlengkapan-keselamatan",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
       "image": "assets/img/products/ANTI RIOT HELM PRO.jpeg",
       "shortDesc": "Helm anti-huru-hara material ABS, visor PC 2.0–5.0 mm, pelindung leher kulit buatan tahan api.",
       "specs": [
@@ -130,8 +130,8 @@
     {
       "id": "gas-mask-wl",
       "title": "Gas Mask WL",
-      "category": "Perlengkapan Keselamatan",
-      "filterClass": "filter-perlengkapan-keselamatan",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
       "image": "assets/img/products/GAS MASK WL.jpeg",
       "shortDesc": "Masker gas material aloi & karet alami, ulir sekrup NATO, berat 250gr, visor anti-kabut ganda.",
       "specs": [
@@ -153,8 +153,8 @@
     {
       "id": "anti-riot-shield-fox-13",
       "title": "Anti Riot Shield Fox 13",
-      "category": "Perlengkapan Keselamatan",
-      "filterClass": "filter-perlengkapan-keselamatan",
+      "category": "Perlengkapan Taktis",
+      "filterClass": "filter-perlengkapan-taktis",
       "image": "assets/img/products/ANTI RIOT SHIELD FOX 13.jpeg",
       "shortDesc": "Perisai anti-huru-hara transparan material ABS, diameter 660mm, tebal 4.0mm, berat 2,78kg.",
       "specs": [
@@ -265,6 +265,32 @@
         { "label": "Kekuatan mengupas (N/30mm)", "value": "&gt; 9" },
         { "label": "Kinerja impermeabilitas (Pa)", "value": "Tekanan hidrostatik &gt; 4,000" },
         { "label": "Kekuatan pemecah jahitan", "value": "&gt; 400" }
+      ],
+      "notes": [
+        "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
+      ]
+    },
+    {
+      "id": "scba-jiangbo-rhzk-6",
+      "title": "SCBA JIANGBO RHZK-6",
+      "category": "Perlengkapan Keselamatan",
+      "filterClass": "filter-perlengkapan-keselamatan",
+      "image": "assets/img/products/SCBA JIANGBO RHZK-6.jpeg",
+      "shortDesc": "Self Contained Breathing Apparatus kapasitas tabung 6 Liter, tekanan kerja 30 MPa, lengkap dengan full face mask & harness.",
+      "specs": [
+        { "label": "Nama Produk", "value": "SCBA JIANGBO RHZK-6" },
+        { "label": "Jenis", "value": "SCBA / Self Contained Breathing Apparatus" },
+        { "label": "Kapasitas Tabung", "value": "6 Liter" },
+        { "label": "Tekanan Kerja", "value": "30MPa" },
+        { "label": "Masker", "value": "Full Face Mask" },
+        { "label": "Pressure Gauge", "value": "Tersedia" },
+        { "label": "Harness", "value": "Backplate Dengan Tali Pengaman" },
+        { "label": "Regulator", "value": "Sistem Suplai Udara" },
+        { "label": "Selang", "value": "Selang tekanan tinggi" },
+        {
+          "label": "Keunggulan",
+          "value": "&bull; Tabung udara berkapasitas 6L.<br>&bull; Tekanan kerja hingga 30 Mpa.<br>&bull; Dilengkapi full face mask.<br>&bull; Pressure gauge untuk memantau tekanan tabung.<br>&bull; Harness membantu menopang perangkat saat digunakan.<br>&bull; Sistem suplai udara mandiri.<br>&bull; Cocok untuk kebutuhan pemadam kebakaran, rescue, industri, dan keadaan darurat."
+        }
       ],
       "notes": [
         "Untuk pemesanan silahkan menghubungi kontak yang ada di website kami."
