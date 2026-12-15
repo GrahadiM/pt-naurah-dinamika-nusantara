@@ -31,6 +31,83 @@
 
     <style>
         /*--------------------------------------------------------------
+        # Force Header Mobile View on All Screen Sizes
+        --------------------------------------------------------------*/
+        /* Sembunyikan navigasi horizontal default pada desktop */
+        .header .navmenu ul {
+            display: block !important;
+            position: fixed;
+            overflow-y: auto;
+            top: 60px;
+            right: 20px;
+            bottom: 20px;
+            left: 20px;
+            padding: 10px 0;
+            margin: 0;
+            list-style: none;
+            border-radius: 10px;
+            background-color: var(--surface-color, #ffffff);
+            border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+            box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateX(calc(100% + 28px));
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, visibility 0s linear 0.35s;
+            z-index: 9998;
+        }
+
+        /* Ukuran 1/4 lebar layar dan posisi di sisi kanan pada desktop */
+        @media (min-width: 1200px) {
+            .header .navmenu ul {
+                left: auto;
+                right: 20px;
+                width: 20vw;
+                min-width: 150px;
+            }
+        }
+
+        /* Tampilan menu mobile/popup saat aktif */
+        .mobile-nav-active .navmenu ul {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateX(0);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, visibility 0s linear 0s;
+        }
+
+        /* Pastikan tombol menu burger selalu terlihat di semua resolusi */
+        .header .mobile-nav-toggle {
+            display: block !important;
+            cursor: pointer;
+            font-size: 28px;
+            color: var(--heading-color, #222222);
+            line-height: 0;
+            transition: 0.5s;
+            z-index: 9999;
+        }
+
+        .mobile-nav-active .navmenu ul li,
+        .header .navmenu ul li {
+            padding: 10px 20px;
+        }
+
+        .mobile-nav-active .navmenu ul li a,
+        .header .navmenu ul li a {
+            color: var(--heading-color, #222222);
+            font-size: 16px;
+            font-weight: 600;
+            display: block;
+        }
+
+        .mobile-nav-active .navmenu ul li a:hover,
+        .mobile-nav-active .navmenu ul li a.active,
+        .header .navmenu ul li a:hover,
+        .header .navmenu ul li a.active {
+            color: var(--accent-color);
+        }
+
+        /*--------------------------------------------------------------
         # Products Section (Selaras dengan Tema Halaman)
         --------------------------------------------------------------*/
         .products .products-filters {
@@ -256,8 +333,6 @@
                 </ul>
                 <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
             </nav>
-
-            <a class="btn-getstarted" href="https://wa.me/?phone=%2B6285767113554&text=Saya+tertarik+dan+ingin+mendapatkan+informasi+lebih+lanjut+tentang+penawaran+Anda." target="_blank">WhatsApp</a>
 
         </div>
     </header>
